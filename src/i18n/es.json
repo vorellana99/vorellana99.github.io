@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Skills",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Victor Orellana",
+    "role": "IA Engineer & Full Stack",
+    "tagline": "Construyo productos inteligentes de principio a fin — desde modelos de machine learning y sistemas con LLMs hasta las aplicaciones web que les dan vida.",
+    "cta_projects": "Ver proyectos",
+    "cta_resume": "Descargar CV"
+  },
+  "about": {
+    "label": "01 / Sobre mí",
+    "title": "Sobre mí",
+    "p1": "Soy Ingeniero de IA y desarrollador Full Stack enfocado en convertir ideas en productos reales y listos para producción. Disfruto trabajar en todo el stack — diseñar pipelines de datos y modelos de ML, integrar modelos de lenguaje, y construir interfaces limpias y rápidas.",
+    "p2": "Me importa la ingeniería pragmática: soluciones simples, código legible e impacto medible. Cuando no estoy desarrollando, exploro nuevas investigaciones de IA, contribuyo a proyectos personales y aprendo algo nuevo.",
+    "based": "Basado en Latinoamérica · Abierto a trabajo remoto"
+  },
+  "experience": {
+    "label": "02 / Experiencia",
+    "title": "Dónde he trabajado",
+    "present": "Actualidad"
+  },
+  "projects": {
+    "label": "03 / Proyectos",
+    "title": "Trabajo destacado",
+    "view": "Ver proyecto",
+    "code": "Código fuente"
+  },
+  "skills": {
+    "label": "04 / Skills",
+    "title": "Herramientas y tecnologías",
+    "ai": "IA / Machine Learning",
+    "fullstack": "Full Stack",
+    "tools": "Herramientas y Cloud"
+  },
+  "contact": {
+    "label": "05 / Contacto",
+    "title": "Construyamos algo juntos",
+    "text": "Actualmente estoy abierto a nuevas oportunidades y colaboraciones. ¿Tienes una idea o un puesto en mente? Mi bandeja de entrada siempre está abierta.",
+    "cta": "Escríbeme"
+  },
+  "footer": {
+    "built": "Diseñado y construido por Victor Orellana",
+    "rights": "Todos los derechos reservados."
+  }
+}

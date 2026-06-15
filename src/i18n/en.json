@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Victor Orellana",
+    "role": "IA Engineer & Full Stack",
+    "tagline": "I build intelligent products end-to-end — from machine learning models and LLM-powered systems to the web apps that bring them to life.",
+    "cta_projects": "View projects",
+    "cta_resume": "Download CV"
+  },
+  "about": {
+    "label": "01 / About",
+    "title": "About me",
+    "p1": "I'm an AI Engineer and Full Stack developer focused on turning ideas into real, production-ready products. I enjoy working across the whole stack — designing data pipelines and ML models, integrating large language models, and shipping clean, fast user interfaces.",
+    "p2": "I care about pragmatic engineering: simple solutions, readable code and measurable impact. When I'm not building, I'm exploring new AI research, contributing to side projects, and learning something new.",
+    "based": "Based in Latin America · Open to remote work"
+  },
+  "experience": {
+    "label": "02 / Experience",
+    "title": "Where I've worked",
+    "present": "Present"
+  },
+  "projects": {
+    "label": "03 / Projects",
+    "title": "Selected work",
+    "view": "View project",
+    "code": "Source code"
+  },
+  "skills": {
+    "label": "04 / Skills",
+    "title": "Tools & technologies",
+    "ai": "AI / Machine Learning",
+    "fullstack": "Full Stack",
+    "tools": "Tooling & Cloud"
+  },
+  "contact": {
+    "label": "05 / Contact",
+    "title": "Let's build something",
+    "text": "I'm currently open to new opportunities and collaborations. Got an idea or a role in mind? My inbox is always open.",
+    "cta": "Say hello"
+  },
+  "footer": {
+    "built": "Designed & built by Victor Orellana",
+    "rights": "All rights reserved."
+  }
+}
