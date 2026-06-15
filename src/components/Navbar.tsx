@@ -1,10 +1,17 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Menu, X } from 'lucide-react'
 
 import LanguageToggle from './LanguageToggle'
 
-const SECTIONS = ['about', 'experience', 'projects', 'skills', 'contact'] as const
+// Section anchors live on the home route; Blog is its own page.
+const LINKS = [
+  { key: 'about', to: '/#about' },
+  { key: 'background', to: '/#background' },
+  { key: 'projects', to: '/#projects' },
+  { key: 'blog', to: '/blog' },
+] as const
 
 export default function Navbar() {
   const { t } = useTranslation()
@@ -25,21 +32,27 @@ export default function Navbar() {
       }`}
     >
       <nav className="mx-auto flex h-16 max-w-content items-center justify-between px-6">
-        <a href="#hero" className="font-mono text-sm font-medium text-white">
+        <Link to="/" className="font-mono text-sm font-medium text-white">
           VO<span className="text-accent">.</span>
-        </a>
+        </Link>
 
-        {/* Desktop links */}
+        {/* Desktop */}
         <div className="hidden items-center gap-8 md:flex">
           <ul className="flex items-center gap-7 font-mono text-sm">
-            {SECTIONS.map((id) => (
-              <li key={id}>
-                <a href={`#${id}`} className="link-underline">
-                  {t(`nav.${id}`)}
-                </a>
+            {LINKS.map((l) => (
+              <li key={l.key}>
+                <Link to={l.to} className="link-underline">
+                  {t(`nav.${l.key}`)}
+                </Link>
               </li>
             ))}
           </ul>
+          <Link
+            to="/#contact"
+            className="rounded-md border border-accent/40 px-3.5 py-1.5 font-mono text-sm text-accent transition-colors hover:bg-accent hover:text-ink-950"
+          >
+            {t('nav.contact')}
+          </Link>
           <LanguageToggle />
         </div>
 
@@ -62,17 +75,26 @@ export default function Navbar() {
       {open && (
         <div className="border-t border-white/5 bg-ink-950/95 backdrop-blur-md md:hidden">
           <ul className="flex flex-col gap-1 px-6 py-4 font-mono text-sm">
-            {SECTIONS.map((id) => (
-              <li key={id}>
-                <a
-                  href={`#${id}`}
+            {LINKS.map((l) => (
+              <li key={l.key}>
+                <Link
+                  to={l.to}
                   onClick={() => setOpen(false)}
                   className="block py-2 text-neutral-300 hover:text-white"
                 >
-                  {t(`nav.${id}`)}
-                </a>
+                  {t(`nav.${l.key}`)}
+                </Link>
               </li>
             ))}
+            <li>
+              <Link
+                to="/#contact"
+                onClick={() => setOpen(false)}
+                className="block py-2 text-accent"
+              >
+                {t('nav.contact')}
+              </Link>
+            </li>
           </ul>
         </div>
       )}

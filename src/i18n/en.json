@@ -1,9 +1,9 @@
 {
   "nav": {
     "about": "About",
-    "experience": "Experience",
+    "background": "Background",
     "projects": "Projects",
-    "skills": "Skills",
+    "blog": "Blog",
     "contact": "Contact"
   },
   "hero": {
@@ -21,10 +21,14 @@
     "p2": "I care about pragmatic engineering: simple solutions, readable code and measurable impact. When I'm not building, I'm exploring new AI research, contributing to side projects, and learning something new.",
     "based": "Based in Latin America · Open to remote work"
   },
-  "experience": {
-    "label": "02 / Experience",
-    "title": "Where I've worked",
-    "present": "Present"
+  "background": {
+    "label": "02 / Background",
+    "title": "My journey",
+    "tab_experience": "Experience",
+    "tab_education": "Education",
+    "tab_certifications": "Certifications",
+    "present": "Present",
+    "view_credential": "View credential"
   },
   "projects": {
     "label": "03 / Projects",
@@ -38,6 +42,18 @@
     "ai": "AI / Machine Learning",
     "fullstack": "Full Stack",
     "tools": "Tooling & Cloud"
+  },
+  "blog": {
+    "label": "Blog",
+    "title": "Writing",
+    "subtitle": "Notes on AI, engineering and building things.",
+    "latest": "Latest posts",
+    "read_more": "Read post",
+    "view_all": "View all posts",
+    "back": "Back to blog",
+    "back_home": "Back home",
+    "empty": "No posts yet — check back soon.",
+    "published": "Published"
   },
   "contact": {
     "label": "05 / Contact",

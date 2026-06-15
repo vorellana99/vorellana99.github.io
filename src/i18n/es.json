@@ -1,9 +1,9 @@
 {
   "nav": {
     "about": "Sobre mí",
-    "experience": "Experiencia",
+    "background": "Trayectoria",
     "projects": "Proyectos",
-    "skills": "Skills",
+    "blog": "Blog",
     "contact": "Contacto"
   },
   "hero": {
@@ -21,10 +21,14 @@
     "p2": "Me importa la ingeniería pragmática: soluciones simples, código legible e impacto medible. Cuando no estoy desarrollando, exploro nuevas investigaciones de IA, contribuyo a proyectos personales y aprendo algo nuevo.",
     "based": "Basado en Latinoamérica · Abierto a trabajo remoto"
   },
-  "experience": {
-    "label": "02 / Experiencia",
-    "title": "Dónde he trabajado",
-    "present": "Actualidad"
+  "background": {
+    "label": "02 / Trayectoria",
+    "title": "Mi recorrido",
+    "tab_experience": "Experiencia",
+    "tab_education": "Educación",
+    "tab_certifications": "Certificaciones",
+    "present": "Actualidad",
+    "view_credential": "Ver credencial"
   },
   "projects": {
     "label": "03 / Proyectos",
@@ -38,6 +42,18 @@
     "ai": "IA / Machine Learning",
     "fullstack": "Full Stack",
     "tools": "Herramientas y Cloud"
+  },
+  "blog": {
+    "label": "Blog",
+    "title": "Escritos",
+    "subtitle": "Notas sobre IA, ingeniería y construir cosas.",
+    "latest": "Últimos posts",
+    "read_more": "Leer post",
+    "view_all": "Ver todos los posts",
+    "back": "Volver al blog",
+    "back_home": "Volver al inicio",
+    "empty": "Aún no hay posts — vuelve pronto.",
+    "published": "Publicado"
   },
   "contact": {
     "label": "05 / Contacto",
