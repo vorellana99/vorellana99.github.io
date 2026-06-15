@@ -19,7 +19,8 @@
     "title": "Sobre mí",
     "p1": "Soy Ingeniero de IA y desarrollador Full Stack enfocado en convertir ideas en productos reales y listos para producción. Disfruto trabajar en todo el stack — diseñar pipelines de datos y modelos de ML, integrar modelos de lenguaje, y construir interfaces limpias y rápidas.",
     "p2": "Me importa la ingeniería pragmática: soluciones simples, código legible e impacto medible. Cuando no estoy desarrollando, exploro nuevas investigaciones de IA, contribuyo a proyectos personales y aprendo algo nuevo.",
-    "based": "Basado en Lima, Perú · Abierto a trabajo remoto"
+    "based": "Basado en Lima, Perú · Abierto a trabajo remoto",
+    "stack": "Stack tecnológico"
   },
   "background": {
     "label": "02 / Trayectoria",
@@ -37,8 +38,6 @@
     "code": "Código fuente"
   },
   "skills": {
-    "label": "04 / Skills",
-    "title": "Herramientas y tecnologías",
     "ai": "IA / Machine Learning",
     "fullstack": "Full Stack",
     "tools": "Herramientas y Cloud"
@@ -56,7 +55,7 @@
     "published": "Publicado"
   },
   "contact": {
-    "label": "05 / Contacto",
+    "label": "04 / Contacto",
     "title": "Construyamos algo juntos",
     "text": "Actualmente estoy abierto a nuevas oportunidades y colaboraciones. ¿Tienes una idea o un puesto en mente? Mi bandeja de entrada siempre está abierta.",
     "cta": "Escríbeme"

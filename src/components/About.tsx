@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { MapPin } from 'lucide-react'
 
 import Reveal from './Reveal'
+import SkillsStack from './SkillsStack'
 
 export default function About() {
   const { t } = useTranslation()
@@ -35,6 +36,15 @@ export default function About() {
           </div>
         </Reveal>
       </div>
+
+      <Reveal delay={0.1}>
+        <h3 className="mt-16 text-xl font-semibold tracking-tight text-white">
+          {t('about.stack')}
+        </h3>
+        <div className="mt-6">
+          <SkillsStack />
+        </div>
+      </Reveal>
     </section>
   )
 }
