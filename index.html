@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Victor Orellana — IA Engineer & Full Stack. Portfolio, projects and experience."
+    />
+    <meta name="author" content="Victor Orellana" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Victor Orellana — IA Engineer & Full Stack" />
+    <meta
+      property="og:description"
+      content="IA Engineer & Full Stack developer. Projects, experience and skills."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vorellana99.github.io/" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Victor Orellana — IA Engineer & Full Stack</title>
+
+    <!-- SPA GitHub Pages: restore the deep-link path saved by 404.html before the router boots. -->
+    <script>
+      ;(function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&')
+            })
+            .join('?')
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash)
+        }
+      })(window.location)
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

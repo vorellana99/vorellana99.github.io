@@ -1,0 +1,32 @@
+---
+title: "Lessons from deploying ML models"
+date: "2026-06-12"
+excerpt: "Training is the easy part. Here's what I learned taking machine learning models from a notebook to reliable production services."
+tags: ["ML", "MLOps", "Backend"]
+---
+
+A model that hits 95% accuracy in a notebook can still fail badly in production.
+Most of the hard problems show up *after* training.
+
+## The notebook is not the product
+
+To ship a model you also need:
+
+- A stable inference API with input validation.
+- Reproducible environments (pin versions, containerize).
+- Versioning for both code **and** model artifacts.
+
+## Monitor what matters
+
+Latency dashboards aren't enough. Watch for **data drift** and track prediction
+quality over time — models silently degrade as the world changes.
+
+## Start simple
+
+A boring, well-monitored baseline in production beats a fancy model stuck in a
+notebook. Ship the simple version, measure, then iterate.
+
+## Takeaway
+
+Deploying ML is a **software** problem as much as a modeling one. Reliability,
+observability and reproducibility are what turn a model into a product.

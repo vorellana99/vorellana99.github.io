@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "background": "Trayectoria",
+    "projects": "Proyectos",
+    "blog": "Blog",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Victor Orellana",
+    "role": "IA Engineer & Full Stack",
+    "tagline": "Construyo productos inteligentes de principio a fin — desde modelos de machine learning y sistemas con LLMs hasta las aplicaciones web que les dan vida.",
+    "cta_projects": "Ver proyectos",
+    "cta_resume": "Descargar CV"
+  },
+  "about": {
+    "label": "01 / Sobre mí",
+    "title": "Sobre mí",
+    "p1": "Soy Ingeniero de IA y desarrollador Full Stack enfocado en convertir ideas en productos reales y listos para producción. Disfruto trabajar en todo el stack — diseñar pipelines de datos y modelos de ML, integrar modelos de lenguaje, y construir interfaces limpias y rápidas.",
+    "p2": "Me importa la ingeniería pragmática: soluciones simples, código legible e impacto medible. Cuando no estoy desarrollando, exploro nuevas investigaciones de IA, contribuyo a proyectos personales y aprendo algo nuevo.",
+    "based": "Basado en Lima, Perú · Abierto a trabajo remoto",
+    "stack": "Stack tecnológico"
+  },
+  "background": {
+    "label": "02 / Trayectoria",
+    "title": "Mi recorrido",
+    "tab_experience": "Experiencia",
+    "tab_education": "Educación",
+    "tab_certifications": "Certificaciones",
+    "present": "Actualidad",
+    "view_credential": "Ver credencial"
+  },
+  "projects": {
+    "label": "03 / Proyectos",
+    "title": "Trabajo destacado",
+    "view": "Ver proyecto",
+    "code": "Código fuente"
+  },
+  "skills": {
+    "ai": "IA / Machine Learning",
+    "fullstack": "Full Stack",
+    "tools": "Herramientas y Cloud"
+  },
+  "blog": {
+    "label": "Blog",
+    "title": "Escritos",
+    "subtitle": "Notas sobre IA, ingeniería y construir cosas.",
+    "latest": "Últimos posts",
+    "read_more": "Leer post",
+    "view_all": "Ver todos los posts",
+    "back": "Volver al blog",
+    "back_home": "Volver al inicio",
+    "empty": "Aún no hay posts — vuelve pronto.",
+    "published": "Publicado"
+  },
+  "contact": {
+    "label": "04 / Contacto",
+    "title": "Construyamos algo juntos",
+    "text": "Actualmente estoy abierto a nuevas oportunidades y colaboraciones. ¿Tienes una idea o un puesto en mente? Mi bandeja de entrada siempre está abierta.",
+    "cta": "Escríbeme"
+  },
+  "footer": {
+    "built": "Diseñado y construido por Victor Orellana",
+    "rights": "Todos los derechos reservados."
+  }
+}

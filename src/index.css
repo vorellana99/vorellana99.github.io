@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* offset for the fixed navbar */
+  }
+
+  body {
+    @apply bg-ink-950 text-neutral-300 font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-accent/30 text-white;
+  }
+
+  /* Custom scrollbar (dark) */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-ink-950;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-ink-700 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-neutral-600;
+  }
+}
+
+@layer components {
+  .section {
+    @apply mx-auto w-full max-w-content px-6 py-24 md:py-32;
+  }
+
+  .section-label {
+    @apply font-mono text-sm text-accent;
+  }
+
+  .section-title {
+    @apply mt-3 text-3xl font-semibold tracking-tight text-white md:text-4xl;
+  }
+
+  .link-underline {
+    @apply relative text-neutral-300 transition-colors hover:text-white;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,31 @@
+---
+title: "Building reliable RAG systems"
+date: "2026-05-20"
+excerpt: "A practical look at retrieval-augmented generation: chunking, embeddings, evaluation and the mistakes I stopped making."
+tags: ["AI", "LLMs", "RAG"]
+---
+
+Retrieval-augmented generation (RAG) sounds simple: fetch relevant context, hand
+it to an LLM, get a grounded answer. In practice, the gap between a demo and a
+reliable system is where most of the work lives.
+
+## Chunking matters more than you think
+
+The way you split documents has an outsized impact on retrieval quality. A few
+rules of thumb that have served me well:
+
+- Keep chunks semantically coherent — split on headings, not arbitrary token counts.
+- Add a bit of overlap so context isn't lost at boundaries.
+- Store useful metadata (source, section, date) alongside each chunk.
+
+## Always evaluate
+
+> If you can't measure it, you can't improve it.
+
+Build a small evaluation set early. Even 30–50 question/answer pairs let you
+catch regressions when you change your prompt, model or chunking strategy.
+
+## Closing thoughts
+
+RAG is less about the model and more about the **plumbing** around it. Invest in
+retrieval quality and evaluation, and the rest gets a lot easier.

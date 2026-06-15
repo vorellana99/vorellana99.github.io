@@ -1,0 +1,32 @@
+---
+title: "Prompt engineering in practice"
+date: "2026-06-08"
+excerpt: "Beyond clever wording: structure, examples and evaluation are what make prompts actually work in production."
+tags: ["AI", "LLMs", "Prompting"]
+---
+
+Prompt engineering gets a bad reputation as "just typing nicely". In real
+products, it's a disciplined process closer to API design than to magic words.
+
+## Structure beats cleverness
+
+Clear, structured prompts outperform clever ones almost every time:
+
+- State the role and the goal up front.
+- Separate instructions from data (use delimiters or sections).
+- Ask for a specific output format — and validate it.
+
+## Show, don't just tell
+
+A couple of well-chosen examples (few-shot) often beat paragraphs of
+instructions. Pick examples that cover your tricky edge cases.
+
+## Treat prompts like code
+
+Version them, review them, and test them against a small evaluation set. A prompt
+that "feels better" isn't an improvement until the numbers agree.
+
+## Takeaway
+
+Good prompting is **engineering**: structure, examples, and measurement. The
+wording matters far less than the process around it.
