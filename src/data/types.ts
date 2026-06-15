@@ -1,8 +1,13 @@
+import type { ComponentType } from 'react'
+
 /** A string available in both supported languages. */
 export type Localized = {
   en: string
   es: string
 }
+
+/** Any icon component that accepts a className (react-icons or lucide-react). */
+export type IconComponent = ComponentType<{ className?: string }>
 
 export type Experience = {
   company: string
@@ -25,8 +30,15 @@ export type Project = {
   repo?: string
 }
 
+export type Skill = {
+  name: string
+  Icon: IconComponent
+}
+
 export type SkillGroup = {
   /** i18n key under "skills" (ai | fullstack | tools). */
   key: 'ai' | 'fullstack' | 'tools'
-  items: string[]
+  /** Icon shown next to the category title. */
+  Icon: IconComponent
+  items: Skill[]
 }
