@@ -2,12 +2,12 @@ import { useTranslation } from 'react-i18next'
 
 import Reveal from '../components/Reveal'
 import PostCard from '../components/PostCard'
-import { postsForLang } from '../blog/posts'
+import { getPosts } from '../blog/posts'
 
 export default function BlogListPage() {
   const { t, i18n } = useTranslation()
   const lang = i18n.language.startsWith('es') ? 'es' : 'en'
-  const items = postsForLang(lang)
+  const items = getPosts(lang)
 
   return (
     <section className="section min-h-screen pt-32">

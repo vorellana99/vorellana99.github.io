@@ -9,7 +9,7 @@ export default function BlogPostPage() {
   const { t, i18n } = useTranslation()
   const lang = i18n.language.startsWith('es') ? 'es' : 'en'
 
-  const post = slug ? getPost(slug) : undefined
+  const post = slug ? getPost(slug, lang) : undefined
 
   if (!post) {
     return (

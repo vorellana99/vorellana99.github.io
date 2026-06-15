@@ -1,0 +1,34 @@
+---
+title: "Lecciones desplegando modelos de ML"
+date: "2026-06-12"
+excerpt: "Entrenar es la parte fácil. Esto aprendí llevando modelos de machine learning desde un notebook hasta servicios confiables en producción."
+tags: ["ML", "MLOps", "Backend"]
+---
+
+Un modelo con 95% de accuracy en un notebook puede fallar feo en producción. La
+mayoría de los problemas difíciles aparecen *después* de entrenar.
+
+## El notebook no es el producto
+
+Para desplegar un modelo también necesitas:
+
+- Una API de inferencia estable con validación de entrada.
+- Entornos reproducibles (fija versiones, usa contenedores).
+- Versionado tanto del código **como** de los artefactos del modelo.
+
+## Monitorea lo que importa
+
+Los dashboards de latencia no bastan. Vigila el **data drift** y mide la calidad
+de las predicciones en el tiempo — los modelos se degradan en silencio a medida
+que el mundo cambia.
+
+## Empieza simple
+
+Un baseline aburrido y bien monitoreado en producción le gana a un modelo
+sofisticado atrapado en un notebook. Despliega la versión simple, mide y luego
+itera.
+
+## Conclusión
+
+Desplegar ML es tanto un problema de **software** como de modelado. Confiabilidad,
+observabilidad y reproducibilidad son lo que convierte un modelo en un producto.

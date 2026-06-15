@@ -1,0 +1,35 @@
+---
+title: "Construyendo sistemas RAG confiables"
+date: "2026-05-20"
+excerpt: "Una mirada práctica a la generación aumentada por recuperación: chunking, embeddings, evaluación y los errores que dejé de cometer."
+tags: ["IA", "LLMs", "RAG"]
+---
+
+La generación aumentada por recuperación (RAG) suena simple: traer contexto
+relevante, dárselo a un LLM y obtener una respuesta fundamentada. En la práctica,
+la distancia entre un demo y un sistema confiable es donde vive casi todo el
+trabajo.
+
+## El chunking importa más de lo que crees
+
+La forma en que divides los documentos tiene un impacto enorme en la calidad de
+la recuperación. Algunas reglas que me han servido:
+
+- Mantén los chunks semánticamente coherentes — divide por encabezados, no por
+  un número arbitrario de tokens.
+- Agrega algo de solapamiento para no perder contexto en los bordes.
+- Guarda metadata útil (fuente, sección, fecha) junto a cada chunk.
+
+## Evalúa siempre
+
+> Si no lo puedes medir, no lo puedes mejorar.
+
+Arma un set de evaluación pequeño desde temprano. Incluso 30–50 pares de
+pregunta/respuesta te permiten detectar regresiones cuando cambias el prompt, el
+modelo o la estrategia de chunking.
+
+## Reflexión final
+
+RAG tiene menos que ver con el modelo y más con la **plomería** a su alrededor.
+Invierte en calidad de recuperación y evaluación, y el resto se vuelve mucho más
+fácil.

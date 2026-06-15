@@ -4,12 +4,12 @@ import { ArrowRight } from 'lucide-react'
 
 import Reveal from './Reveal'
 import PostCard from './PostCard'
-import { postsForLang } from '../blog/posts'
+import { getPosts } from '../blog/posts'
 
 export default function BlogTeaser() {
   const { t, i18n } = useTranslation()
   const lang = i18n.language.startsWith('es') ? 'es' : 'en'
-  const latest = postsForLang(lang).slice(0, 2)
+  const latest = getPosts(lang).slice(0, 2)
 
   if (latest.length === 0) return null
 

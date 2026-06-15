@@ -5,12 +5,12 @@ import { Menu, X } from 'lucide-react'
 
 import LanguageToggle from './LanguageToggle'
 
-// Section anchors live on the home route; Blog is its own page.
+// All nav items are home-route anchors; the blog teaser section links out to /blog.
 const LINKS = [
   { key: 'about', to: '/#about' },
   { key: 'background', to: '/#background' },
   { key: 'projects', to: '/#projects' },
-  { key: 'blog', to: '/blog' },
+  { key: 'blog', to: '/#blog' },
 ] as const
 
 export default function Navbar() {
