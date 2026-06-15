@@ -38,6 +38,6 @@ export const skills: SkillGroup[] = [
 // Social / contact links — update with your real profiles.
 export const socials = {
   github: 'https://github.com/vorellana99',
-  linkedin: 'https://www.linkedin.com/in/vorellana99',
+  linkedin: 'https://www.linkedin.com/in/victor-orellana/',
   email: 'vorellana99@gmail.com',
 }
